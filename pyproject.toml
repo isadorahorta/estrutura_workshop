@@ -1,0 +1,16 @@
+[project]
+name = "EstruturaProjetos"
+version = "3.11.3"
+description = "Projeto para aprender como estruturar um projeto grande de forma clara e eficaz"
+authors = [
+    {name = "Isadora Rates",email = "dorarates19@gmail.com"}
+]
+requires-python = ">=3.11"
+dependencies = [
+    "pandas (>=3.0.0,<4.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
